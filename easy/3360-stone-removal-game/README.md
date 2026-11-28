@@ -48,20 +48,20 @@ Java
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 41.8 MB (beats 12.08%)  
-**Submitted:** 2026-11-28T20:10:00.038Z  
+**Memory:** 41.4 MB (beats 54.22%)  
+**Submitted:** 2026-11-28T20:14:33.262Z  
 
 ```java
 class Solution {
     public boolean canAliceWin(int n) {
        int remove=10;
-       boolean aliceturn=true;
+       int turn=0;
        while(n>=remove){
         n=n-remove;
         remove--;
-        aliceturn = !aliceturn;
+        turn++;
        }
-       return !aliceturn;
+       return turn%2==1;
     
     }
 }
