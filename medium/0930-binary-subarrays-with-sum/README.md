@@ -44,28 +44,26 @@ Output: 15
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2679 ms (beats 5.04%)  
-**Memory:** 49.8 MB (beats 94.57%)  
-**Submitted:** 2026-12-03T05:35:25.785Z  
+**Runtime:** 23 ms (beats 32.43%)  
+**Memory:** 50 MB (beats 87.06%)  
+**Submitted:** 2026-12-03T05:49:43.297Z  
 
 ```java
 class Solution {
     public int numSubarraysWithSum(int[] nums, int goal) {
         int n=nums.length;
-        int pre[]=new int[n+1];
-        int right=0,left=n-1;
-        for(int i=0;i<n;i++){
-            pre[i+1]=pre[i]+nums[i];
-        }
+        Map<Integer,Integer> map=new HashMap<>();
+        map.put(0,1);
+        int prefix=0;
         int count=0;
-        for(int l=0;l<n;l++){
-            for(int r=l;r<n;r++){
-                if(pre[r+1]-pre[l]==goal){
-                    count++;
-                }
-            }
+        for(int num:nums){
+            prefix+=num;
+            count+=map.getOrDefault(prefix-goal,0);
+            map.put(prefix,map.getOrDefault(prefix,0)+1);
+
         }
         return count;
+        
         
     }
 }
