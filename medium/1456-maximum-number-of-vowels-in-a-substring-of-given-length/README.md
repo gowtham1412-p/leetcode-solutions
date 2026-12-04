@@ -51,8 +51,8 @@ Explanation: "lee", "eet" and "ode" contain 2 vowels.
 
 **Language:** Java  
 **Runtime:** 13 ms (beats 74.13%)  
-**Memory:** 46 MB (beats 50.72%)  
-**Submitted:** 2026-12-04T14:57:03.540Z  
+**Memory:** 45.8 MB (beats 73.34%)  
+**Submitted:** 2026-12-04T14:57:18.707Z  
 
 ```java
 class Solution {
@@ -71,7 +71,7 @@ class Solution {
                 max=Math.max(max,count);
                 if(isvowel(s.charAt(l)))
                   count--;
-                l++;  
+                  l++;  
 
             }
         }
