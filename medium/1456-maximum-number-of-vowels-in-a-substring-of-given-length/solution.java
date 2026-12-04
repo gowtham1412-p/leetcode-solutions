@@ -14,7 +14,7 @@ class Solution {
                 max=Math.max(max,count);
                 if(isvowel(s.charAt(l)))
                   count--;
-                l++;  
+                  l++;  
 
             }
         }
