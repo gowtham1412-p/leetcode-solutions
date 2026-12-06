@@ -40,9 +40,9 @@ Explanation: The first 6 sub-arrays of size 3 have averages greater than 5. Note
 ## Solution
 
 **Language:** Java  
-**Runtime:** 4 ms (beats 32.44%)  
-**Memory:** 71.4 MB (beats 54.73%)  
-**Submitted:** 2026-12-05T15:30:37.260Z  
+**Runtime:** 3 ms (beats 93.30%)  
+**Memory:** 71.4 MB (beats 53.22%)  
+**Submitted:** 2026-12-06T14:59:09.495Z  
 
 ```java
 class Solution {
