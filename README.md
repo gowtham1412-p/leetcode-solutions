@@ -3,9 +3,9 @@
   <h2>LeetCode Solutions</h2>
   <p>Automated with <a href="https://chromewebstore.google.com/detail/lfichjfhhjffkefegggfocoaamejdlpm"><strong>LeetCommit</strong></a> &bull; Synchronized directly to GitHub</p>
   <p>
-    <img src="https://img.shields.io/badge/Total%20Solved-221-brightgreen?style=flat-square&logo=leetcode" alt="Total Solved" />
+    <img src="https://img.shields.io/badge/Total%20Solved-222-brightgreen?style=flat-square&logo=leetcode" alt="Total Solved" />
     <img src="https://img.shields.io/badge/Streak-11%20Days-orange?style=flat-square&logo=flame" alt="Streak" />
-    <img src="https://img.shields.io/badge/Easy-118-60B5A6?style=flat-square" alt="Easy" />
+    <img src="https://img.shields.io/badge/Easy-119-60B5A6?style=flat-square" alt="Easy" />
     <img src="https://img.shields.io/badge/Medium-102-FFB800?style=flat-square" alt="Medium" />
     <img src="https://img.shields.io/badge/Hard-1-FF2D55?style=flat-square" alt="Hard" />
   </p>
@@ -17,8 +17,8 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Total Solved** | 221 |
-| **🟢 Easy** | 118 |
+| **Total Solved** | 222 |
+| **🟢 Easy** | 119 |
 | **🟡 Medium** | 102 |
 | **🔴 Hard** | 1 |
 | **🔥 Current Streak** | 11 days |
@@ -28,7 +28,7 @@
 
 | Language | Solutions |
 | :--- | :--- |
-| **Java** | 213 |
+| **Java** | 214 |
 | **unknown** | 7 |
 | **C** | 1 |
 
